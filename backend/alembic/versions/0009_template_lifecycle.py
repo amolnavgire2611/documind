@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Add extraction template lifecycle and automation configuration.
 
 Revision ID: 0009_template_lifecycle

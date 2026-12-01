@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # AI Studio Setup (http://localhost:5173/studio)
 
 AI Studio (summaries, comparison, quiz, flashcards, table extraction, mind maps) requires a **real LLM provider**. In mock mode it returns "unavailable".

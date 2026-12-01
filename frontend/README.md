@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI Frontend
 
 React 19 + TypeScript + Vite frontend for the DocuMind AI document intelligence application. The frontend is a single-page application that communicates exclusively with the FastAPI backend through `/api/v1` using Axios.

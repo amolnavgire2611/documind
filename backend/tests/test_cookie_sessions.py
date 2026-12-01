@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 def test_browser_cookie_session_is_http_only_and_csrf_protected(client):
     email = "cookie-session@example.com"
     password = "long-password-123"

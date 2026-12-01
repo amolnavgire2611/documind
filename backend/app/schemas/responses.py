@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Standardized API response envelopes."""
 
 from __future__ import annotations

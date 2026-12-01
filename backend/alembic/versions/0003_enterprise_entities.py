@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Add enterprise entities: user_sessions, message_citations, usage_records, audit_logs, notifications, background_jobs, categories
 
 Revision ID: 0003_enterprise_entities

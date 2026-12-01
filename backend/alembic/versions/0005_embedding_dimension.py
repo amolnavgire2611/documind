@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Align pgvector column dimensions with the configured embedding provider.
 
 Revision ID: 0005_embedding_dimension

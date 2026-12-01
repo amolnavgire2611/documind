@@ -1,3 +1,4 @@
+// Author: Amol Navgire
 import { useCallback, useEffect, useState } from 'react'
 import { Archive, Copy, FilePlus2, FileText, Pencil, Play, Power, RefreshCw, X } from 'lucide-react'
 import { api, type DocumentExtraction, type DocumentItem, type ExtractionField, type ExtractionTemplate } from '../api'

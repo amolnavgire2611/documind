@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind User Manual — Full Deep Step-by-Step Guide
 
 This manual walks through every module and submodule of DocuMind AI with detailed, actionable steps. Screens are reached via the left sidebar unless noted.

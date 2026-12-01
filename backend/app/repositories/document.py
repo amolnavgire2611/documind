@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Document repository with user-scoped authorization."""
 
 from datetime import datetime

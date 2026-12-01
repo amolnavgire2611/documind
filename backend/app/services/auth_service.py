@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Authentication domain service: registration, login, token management, sessions."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 import csv
 import fitz
 import io

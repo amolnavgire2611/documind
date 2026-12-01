@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Authentication repository: users, refresh tokens, sessions."""
 
 from typing import Optional

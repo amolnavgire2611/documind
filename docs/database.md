@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # Database Documentation
 
 See the main [Database Documentation](../DATABASE_DOCUMENTATION.md) for database modes, entities, indexes, migrations, pgvector dimensions, and backup guidance.

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI Codebase Audit
 
 **Audit date:** 2026-11-28  

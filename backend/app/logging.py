@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Structured JSON logging with correlation IDs."""
 
 from __future__ import annotations

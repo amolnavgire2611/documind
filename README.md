@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI
 
 > **Status:** Production-ready · **Version:** 2.0 · **Last Updated:** 2026-11-30

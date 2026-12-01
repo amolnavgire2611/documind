@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Add account lockout, email verification, MFA, notification preferences, and retention policies.
 
 Revision ID: 0007_security_quotas_retention

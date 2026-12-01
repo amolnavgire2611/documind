@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # Architecture
 
 DocuMind AI uses a modular monolith. FastAPI routes handle HTTP, services/providers isolate PDF/AI behavior, SQLAlchemy models persist data, and Pydantic schemas validate contracts. React owns presentation and talks only through `/api/v1`.

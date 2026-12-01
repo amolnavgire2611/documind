@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Merge the two historical document-intelligence migration branches.
 
 Revision ID: 0004_merge_document_intelligence_heads

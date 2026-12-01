@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI API Reference
 
 ## API Request Flow

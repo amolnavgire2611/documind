@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Helpers for browser sessions delivered through HttpOnly cookies."""
 
 from __future__ import annotations

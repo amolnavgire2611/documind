@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Utility to send email notifications via SMTP or log fallback."""
 
 from __future__ import annotations

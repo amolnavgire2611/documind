@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Grounded, structured AI document tools."""
 
 from __future__ import annotations

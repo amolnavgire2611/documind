@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # AI and Retrieval Architecture
 
 ## AI Architecture Overview

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # System Architecture
 
 The detailed, current system design is maintained in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). The production Compose topology is documented in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).

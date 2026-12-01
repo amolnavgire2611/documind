@@ -1,3 +1,4 @@
+// Author: Amol Navgire
 import axios, { type AxiosError, type InternalAxiosRequestConfig } from 'axios'
 
 export const api = axios.create({ baseURL: '/api/v1', withCredentials: true })

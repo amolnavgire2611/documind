@@ -1,3 +1,4 @@
+// Author: Amol Navgire
 import type { ReactNode } from 'react'
 import { AlertCircle, CheckCircle, Eye, FileText, RefreshCw, Star, Trash2, X } from 'lucide-react'
 import type { Citation, DocumentItem } from '../api'

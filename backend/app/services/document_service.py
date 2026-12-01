@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Document domain service: upload, processing, retrieval, lifecycle."""
 
 from __future__ import annotations

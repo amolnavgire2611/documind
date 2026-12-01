@@ -1,3 +1,4 @@
+// Author: Amol Navgire
 import axios from 'axios'
 
 export function errorMessage(error: unknown, fallback: string) {

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Conversation repository with user-scoped authorization."""
 
 from typing import Optional, Sequence

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 #!/usr/bin/env python3
 """Create synthetic, non-confidential document samples for browser UAT."""
 

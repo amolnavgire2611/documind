@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI UI Recovery Report
 
 **Audit date:** 2026-11-30

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 def add_security_headers(app):
     """Add security headers middleware to FastAPI app."""
     from fastapi import Request

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Correlation ID middleware for request tracing."""
 
 from __future__ import annotations

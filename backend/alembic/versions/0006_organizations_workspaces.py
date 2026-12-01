@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Add organizations, departments, workspaces, memberships, and invitations.
 
 Revision ID: 0006_organizations_workspaces

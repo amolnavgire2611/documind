@@ -1,3 +1,4 @@
+// Author: Amol Navgire
 import { useCallback, useEffect, useState } from 'react'
 import { Activity, BarChart3, Coins, FileText, RefreshCw } from 'lucide-react'
 import { api, type ActivityItem, type DashboardStatistics, type UsageSummary } from '../api'

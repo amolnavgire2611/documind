@@ -1,3 +1,4 @@
+// Author: Amol Navgire
 import { useEffect, useState } from 'react'
 import { History } from 'lucide-react'
 import { api, type ActivityItem, type DocumentItem, type NotificationItem } from '../api'

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Add configurable document classification and extraction foundation.
 
 Revision ID: 0008_universal_intelligence_foundation

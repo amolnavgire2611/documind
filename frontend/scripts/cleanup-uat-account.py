@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 #!/usr/bin/env python3
 """Delete only the named disposable UAT organization and account."""
 

@@ -1,3 +1,4 @@
+/* Author: Amol Navgire */
 .intelligence-list, .template-grid, .automation-stats, .automation-links, .analytics-stats, .analytics-grid { display: grid; gap: 14px; }
 .intelligence-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .intelligence-card, .template-create, .template-card, .workflow-editor, .development-empty, .automation-recent { padding: 20px; }

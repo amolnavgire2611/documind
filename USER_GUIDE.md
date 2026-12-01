@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI — User Guide
 
 DocuMind AI is a document intelligence workspace for uploading and searching documents, asking grounded questions, and reviewing page- or section-level source references.

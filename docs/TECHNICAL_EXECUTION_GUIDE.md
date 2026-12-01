@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI — Technical Execution Guide
 
 Comprehensive step-by-step guide to install, configure, build, and run the DocuMind AI project locally and in production.

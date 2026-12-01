@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Tenant and role authorization helpers used by routes and retrieval."""
 
 from __future__ import annotations

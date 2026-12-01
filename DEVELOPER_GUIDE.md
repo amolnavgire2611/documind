@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI Developer Guide
 
 ## Chapter 1: Introduction

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Rate limiting middleware using in-memory store (Redis-backed in production)."""
 
 from __future__ import annotations

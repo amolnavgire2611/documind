@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Base repository with common CRUD operations."""
 
 from typing import TypeVar, Generic, Sequence, Optional

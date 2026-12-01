@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Organization and workspace administration endpoints."""
 
 from __future__ import annotations

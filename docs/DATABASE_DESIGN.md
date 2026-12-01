@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI Database Design
 
 ## Database Design Overview

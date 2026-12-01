@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI API Documentation
 
 Authentication endpoints require bearer access tokens unless otherwise stated.

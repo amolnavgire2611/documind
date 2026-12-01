@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 from datetime import datetime, timedelta, timezone
 from jose import jwt, JWTError
 from argon2 import PasswordHasher

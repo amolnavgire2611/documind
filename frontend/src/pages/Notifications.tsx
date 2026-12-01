@@ -1,3 +1,4 @@
+// Author: Amol Navgire
 import { useCallback, useEffect, useState } from 'react'
 import { Bell, CheckCheck, Trash2 } from 'lucide-react'
 import { api, type NotificationItem } from '../api'

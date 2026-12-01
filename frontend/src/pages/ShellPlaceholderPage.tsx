@@ -1,3 +1,4 @@
+// Author: Amol Navgire
 import { Link } from 'react-router-dom'
 import { ArrowRight, Plug, Users, Workflow } from 'lucide-react'
 

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Add expires_at and review_reminder_at columns to documents table.
 
 Revision ID: 0010_add_document_expiry

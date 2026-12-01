@@ -1,3 +1,4 @@
+// Author: Amol Navgire
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { BrowserRouter, Navigate, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
@@ -398,5 +399,6 @@ function Shell() {
 }
 
 export default function App() {
+  // Created by Amol Navgire
   return <BrowserRouter><Routes><Route path="/login" element={<AuthPage />} /><Route path="/register" element={<AuthPage register />} /><Route path="/*" element={<Protected><Shell /></Protected>} /></Routes></BrowserRouter>
 }

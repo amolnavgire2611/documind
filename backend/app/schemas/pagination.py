@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Pagination utilities for API endpoints."""
 
 from __future__ import annotations

@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # Using a Real AI Provider (OpenAI-Compatible)
 
 By default the app uses `mock` providers (development only). To use a real model:

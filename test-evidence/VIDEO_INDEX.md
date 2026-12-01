@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # Recorded UAT Video Index
 
 Recordings are direct Playwright Chromium browser captures. The original WebM capture was transcoded to MP4 without trimming, compositing, or altering the interaction sequence.

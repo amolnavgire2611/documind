@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 # DocuMind AI Project Guide
 
 > **Version:** 2.0 · **Last Updated:** 2026-11-30 · **Migration Head:** `0006_organizations_workspaces`

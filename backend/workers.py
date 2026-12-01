@@ -1,3 +1,4 @@
+# Author: Amol Navgire
 """Background worker tasks for DocuMind AI.
 
 Uses Celery with Redis as the message broker.
