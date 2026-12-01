@@ -1,0 +1,42 @@
+[
+  {
+    "file": "01-authentication.mp4",
+    "bytes": 1134849
+  },
+  {
+    "file": "02-document-upload-processing.mp4",
+    "bytes": 1036449
+  },
+  {
+    "file": "03-document-management.mp4",
+    "bytes": 1435047
+  },
+  {
+    "file": "04-knowledge-hub-collections.mp4",
+    "bytes": 1276719
+  },
+  {
+    "file": "05-enterprise-search.mp4",
+    "bytes": 1195676
+  },
+  {
+    "file": "06-ai-assistant-real-chat.mp4",
+    "bytes": 1315859
+  },
+  {
+    "file": "07-ai-studio.mp4",
+    "bytes": 1144352
+  },
+  {
+    "file": "08-document-automation.mp4",
+    "bytes": 3361285
+  },
+  {
+    "file": "09-organizations-workspaces.mp4",
+    "bytes": 1749447
+  },
+  {
+    "file": "10-exports-and-error-handling.mp4",
+    "bytes": 2534675
+  }
+]

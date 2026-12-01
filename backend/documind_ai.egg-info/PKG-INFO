@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: documind-ai
+Version: 0.1.0
+Summary: Document intelligence and RAG platform
+Requires-Python: >=3.12
+Requires-Dist: fastapi<1,>=0.115
+Requires-Dist: uvicorn[standard]<1,>=0.32
+Requires-Dist: pydantic<3,>=2.9
+Requires-Dist: pydantic-settings<3,>=2.6
+Requires-Dist: sqlalchemy<3,>=2.0
+Requires-Dist: psycopg[binary,pool]<4,>=3.2
+Requires-Dist: pgvector<1,>=0.3
+Requires-Dist: alembic<2,>=1.14
+Requires-Dist: pymupdf<2,>=1.25
+Requires-Dist: python-jose[cryptography]<4,>=3.3
+Requires-Dist: argon2-cffi<24,>=23.1
+Requires-Dist: python-multipart<1,>=0.0.12
+Requires-Dist: httpx<1,>=0.28
+Requires-Dist: email-validator<3,>=2.2
+Provides-Extra: dev
+Requires-Dist: pytest<9,>=8.3; extra == "dev"
+Requires-Dist: pytest-cov<7,>=6; extra == "dev"

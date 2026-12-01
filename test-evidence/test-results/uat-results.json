@@ -1,0 +1,516 @@
+{
+  "generatedAt": "2026-11-30T10:33:53.402Z",
+  "baseUrl": "http://localhost:5173",
+  "browser": "Playwright Chromium, headless, 1440x1000 video capture",
+  "llmProvider": "mock",
+  "embeddingProvider": "mock",
+  "apiReadiness": "Database healthy; Redis health check returned HTTP 503.",
+  "videos": [
+    {
+      "index": 1,
+      "label": "authentication",
+      "video": "videos/01-authentication.mp4",
+      "status": "PASS",
+      "cases": [
+        {
+          "name": "Disposable account registration and immediate session",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Logout returns to the sign-in screen",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Login restores the authenticated workspace",
+          "status": "PASS",
+          "details": ""
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/01-registration-session.png",
+        "test-evidence/screenshots/01-authenticated-overview.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "errors": []
+    },
+    {
+      "index": 2,
+      "label": "document-upload-processing",
+      "video": "videos/02-document-upload-processing.mp4",
+      "status": "FAIL",
+      "cases": [
+        {
+          "name": "document-upload-processing workflow completed",
+          "status": "FAIL",
+          "details": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for getByText(/document[s]? uploaded and queued for processing/i) to be visible\n"
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/02-document-upload-processing-failure.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "errors": [
+        "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for getByText(/document[s]? uploaded and queued for processing/i) to be visible\n"
+      ]
+    },
+    {
+      "index": 3,
+      "label": "document-management",
+      "video": "videos/03-document-management.mp4",
+      "status": "PARTIAL",
+      "cases": [
+        {
+          "name": "Search filters the document list by filename",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Sorting controls can be changed",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Document preview opens from the list",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Original document download completes",
+          "status": "PASS",
+          "details": "uat-invoice.pdf"
+        },
+        {
+          "name": "Bulk document operation",
+          "status": "BLOCKED",
+          "details": "Fewer than two source rows are present."
+        },
+        {
+          "name": "Individual document delete",
+          "status": "BLOCKED",
+          "details": "The presentation upload was not present."
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/03-document-search.png",
+        "test-evidence/screenshots/03-document-preview.png",
+        "test-evidence/screenshots/03-document-management.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "errors": []
+    },
+    {
+      "index": 4,
+      "label": "knowledge-hub-collections",
+      "video": "videos/04-knowledge-hub-collections.mp4",
+      "status": "PARTIAL",
+      "cases": [
+        {
+          "name": "Collection creation persists through the live API",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Collection detail interaction opens",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Knowledge Hub search finds the created collection",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Collection remains after reloading the page",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Open collection applies its document-folder view",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Add documents from the collection workflow",
+          "status": "BLOCKED",
+          "details": "The collection UI has no add/move-to-collection action."
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/04-created-collection.png",
+        "test-evidence/screenshots/04-collection-details.png",
+        "test-evidence/screenshots/04-collection-persistence.png",
+        "test-evidence/screenshots/04-collection-document-view.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "errors": []
+    },
+    {
+      "index": 5,
+      "label": "enterprise-search",
+      "video": "videos/05-enterprise-search.mp4",
+      "status": "FAIL",
+      "cases": [
+        {
+          "name": "Keyword query returns source passages",
+          "status": "PASS",
+          "details": "2 passage(s); first source: uat-invoice.pdf\nPage 1\nSynthetic DocuMind UAT invoice Marker UAT_EVIDENCE_MARKER Supplier Juniper Fixtures Ltd Invoice UAT-INV-4481; total 1248.50 USD Due date 2026-12-15; purchase"
+        },
+        {
+          "name": "enterprise-search workflow completed",
+          "status": "FAIL",
+          "details": "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('dialog', { name: 'Document preview' }) to be visible\n"
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/05-search-results.png",
+        "test-evidence/screenshots/05-enterprise-search-failure.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "errors": [
+        "locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n  - waiting for getByRole('dialog', { name: 'Document preview' }) to be visible\n"
+      ]
+    },
+    {
+      "index": 6,
+      "label": "ai-assistant-real-chat",
+      "video": "videos/06-ai-assistant-real-chat.mp4",
+      "status": "FAIL",
+      "cases": [
+        {
+          "name": "New conversation is created",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "ai-assistant-real-chat workflow completed",
+          "status": "FAIL",
+          "details": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('form.composer button[type=\"submit\"]')\n"
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/06-ai-assistant-real-chat-failure.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "errors": [
+        "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('form.composer button[type=\"submit\"]')\n"
+      ]
+    },
+    {
+      "index": 7,
+      "label": "ai-studio",
+      "video": "videos/07-ai-studio.mp4",
+      "status": "PARTIAL",
+      "cases": [
+        {
+          "name": "Summarize tool selection interaction",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Compare tool selection interaction",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Create a quiz tool selection interaction",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Flashcards tool selection interaction",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Extract tables tool selection interaction",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Mind map tool selection interaction",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "AI Studio generation and output verification",
+          "status": "BLOCKED",
+          "details": "The mock LLM disables generation; no genuine provider output can be produced."
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/07-ai-studio-mock-provider.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "errors": []
+    },
+    {
+      "index": 8,
+      "label": "document-automation",
+      "video": "videos/08-document-automation.mp4",
+      "status": "PARTIAL",
+      "cases": [
+        {
+          "name": "Custom extraction template is persisted through the API",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Template detail view displays schema, validation, approval, and AI configuration",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Template edit persists a changed name",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Template duplication creates a persisted copy",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Template can be disabled",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Template can be re-enabled",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Template extraction produced a persisted result",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Template archival removes the template from the active gallery",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Workflow outline saves in browser-local draft storage",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Workflow publishing and execution",
+          "status": "BLOCKED",
+          "details": "The product explicitly reports that workflow publishing/execution is unavailable."
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/08-template-details.png",
+        "test-evidence/screenshots/08-template-execution.png",
+        "test-evidence/screenshots/08-template-lifecycle.png",
+        "test-evidence/screenshots/08-workflow-local-draft.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "errors": []
+    },
+    {
+      "index": 9,
+      "label": "organizations-workspaces",
+      "video": "videos/09-organizations-workspaces.mp4",
+      "status": "PARTIAL",
+      "cases": [
+        {
+          "name": "Organization is created through the live API",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Workspace is created and available for selection",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Organization member listing shows the authenticated administrator",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "Workspace member and role changes",
+          "status": "BLOCKED",
+          "details": "The UI requires an organization invitation first; invitation tokens are intentionally not recorded because they are credentials."
+        },
+        {
+          "name": "Department management",
+          "status": "BLOCKED",
+          "details": "No department-management page or backend workflow is available in this application."
+        },
+        {
+          "name": "Workspace switcher persistence",
+          "status": "BLOCKED",
+          "details": "The new workspace was not present in the switcher."
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/09-organization-workspace-created.png",
+        "test-evidence/screenshots/09-member-permission-error.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "pageErrors": [],
+      "errors": []
+    },
+    {
+      "index": 10,
+      "label": "exports-and-error-handling",
+      "video": "videos/10-exports-and-error-handling.mp4",
+      "status": "FAIL",
+      "cases": [
+        {
+          "name": ".JSON export downloads",
+          "status": "PASS",
+          "details": "uat-invoice.pdf.json"
+        },
+        {
+          "name": ".CSV export downloads",
+          "status": "PASS",
+          "details": "uat-invoice.pdf.csv"
+        },
+        {
+          "name": "ZIP bulk export downloads",
+          "status": "PASS",
+          "details": ""
+        },
+        {
+          "name": "exports-and-error-handling workflow completed",
+          "status": "FAIL",
+          "details": "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('alert').filter({ hasText: /not a supported document format/i }) to be visible\n"
+        }
+      ],
+      "screenshots": [
+        "test-evidence/screenshots/10-extracted-text-exports.png",
+        "test-evidence/screenshots/10-bulk-zip-export.png",
+        "test-evidence/screenshots/10-exports-and-error-handling-failure.png"
+      ],
+      "apiErrors": [],
+      "apiClientErrors": [],
+      "requestFailures": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "errors": [
+        "locator.waitFor: Timeout 8000ms exceeded.\nCall log:\n  - waiting for getByRole('alert').filter({ hasText: /not a supported document format/i }) to be visible\n"
+      ]
+    }
+  ],
+  "caseCounts": {
+    "total": 47,
+    "passed": 35,
+    "failed": 4,
+    "blocked": 8
+  },
+  "responsive": {
+    "desktop": {
+      "width": 1440,
+      "height": 1000
+    },
+    "tablet": {
+      "width": 768,
+      "height": 1024
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    },
+    "checks": [
+      {
+        "viewport": 768,
+        "route": "documents",
+        "content": 768,
+        "status": "PASS"
+      },
+      {
+        "viewport": 768,
+        "route": "knowledge-hub",
+        "content": 768,
+        "status": "PASS"
+      },
+      {
+        "viewport": 768,
+        "route": "chat",
+        "content": 768,
+        "status": "PASS"
+      },
+      {
+        "viewport": 768,
+        "route": "studio",
+        "content": 768,
+        "status": "PASS"
+      },
+      {
+        "viewport": 390,
+        "route": "documents",
+        "content": 390,
+        "status": "PASS"
+      },
+      {
+        "viewport": 390,
+        "route": "knowledge-hub",
+        "content": 390,
+        "status": "PASS"
+      },
+      {
+        "viewport": 390,
+        "route": "chat",
+        "content": 390,
+        "status": "PASS"
+      },
+      {
+        "viewport": 390,
+        "route": "studio",
+        "content": 390,
+        "status": "PASS"
+      }
+    ]
+  },
+  "accountDeleted": false,
+  "fixtures": [
+    "test-evidence/test-results/fixtures/uat-invoice.pdf",
+    "test-evidence/test-results/fixtures/uat-invoice.docx",
+    "test-evidence/test-results/fixtures/uat-invoice.xlsx",
+    "test-evidence/test-results/fixtures/uat-invoice.csv",
+    "test-evidence/test-results/fixtures/uat-invoice.pptx"
+  ]
+}
